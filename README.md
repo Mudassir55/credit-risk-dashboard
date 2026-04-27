@@ -69,7 +69,7 @@ streamlit run app.py
 
 ## 🌐 Live Demo
 
-👉 (Add your Streamlit link here)
+👉 (https://credit-risk-dashboard-5ctxjwrvwfwaza6p3jkfpb.streamlit.app/)
 
 ---
 
@@ -86,15 +86,6 @@ credit-risk-dashboard/
 ├── requirements.txt
 └── README.md
 ```
-
----
-
-## 📊 Model Performance
-
-* Accuracy: ~ (your value)
-* Includes ROC Curve & Confusion Matrix
-
----
 
 ## 🚀 Future Improvements
 
